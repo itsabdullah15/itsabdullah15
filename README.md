@@ -12,7 +12,7 @@ AI Engineer with 4+ years building agentic workflows, RAG pipelines and LLM apps
 
 🌐 [abdullahshahid-dev.vercel.app](https://abdullahshahid-dev.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/abdullah1shahid/) · 🐦 [X](https://x.com/abdullah1shahid) · 📸 [Instagram](https://www.instagram.com/abdullxh.speaks/)
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 🚀 What I Do
 
@@ -27,7 +27,7 @@ AI Engineer with 4+ years building agentic workflows, RAG pipelines and LLM apps
 - Developer community growth and advocacy
 - Technical workshops, talks and keynotes
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 📈 Impact
 
@@ -36,7 +36,7 @@ AI Engineer with 4+ years building agentic workflows, RAG pipelines and LLM apps
 - **60%+** less manual effort through Playwright, Selenium and Scrapy automation
 - **50K+** developer community at GDG Cloud New Delhi
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 📌 Pinned Projects
 
@@ -91,7 +91,7 @@ Browser tool where attendees and volunteers add a photo, pick a frame and format
 
 More on the [portfolio](https://abdullahshahid-dev.vercel.app/).
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 💼 Experience
 
@@ -108,7 +108,7 @@ More on the [portfolio](https://abdullahshahid-dev.vercel.app/).
 
 🎓 B.Tech in Computer Science Engineering, Jamia Hamdard (2019–2023). Chairperson of the IEEE Jamia Hamdard Student Branch.
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 🛠️ Tech Stack
 
@@ -130,7 +130,7 @@ More on the [portfolio](https://abdullahshahid-dev.vercel.app/).
 
 **Automation & Testing:** Playwright • Selenium • Scrapy • Robocorp • Pytest
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 🎤 Community & Speaking
 
@@ -138,7 +138,7 @@ More on the [portfolio](https://abdullahshahid-dev.vercel.app/).
 - Keynotes and talks at MeghManthan, IIIT Delhi (400+ attendees), Code 4 Communities and PyDelhi × Django India
 - Mentor at HackArena 2.0 Delhi Zonals
 
-<img src="assets/divider.svg" alt="" width="100%">
+---
 
 ## 📫 Let's talk
 
