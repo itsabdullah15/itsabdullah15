@@ -42,7 +42,7 @@ AI Engineer with 4+ years building agentic workflows, RAG pipelines and LLM apps
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### [Enterprise RAG QA](https://github.com/itsabdullah15/enterprise-rag-qa)
 RAG question-answering platform with FAISS retrieval, evaluation gates in CI and a containerised FastAPI deployment. Recall@5 0.92, MRR 0.88.
@@ -50,7 +50,17 @@ RAG question-answering platform with FAISS retrieval, evaluation gates in CI and
 `Python` `FastAPI` `LangChain` `FAISS` `Docker`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+### [Customer Support RAG](https://github.com/itsabdullah15/customer-support-rag)
+Support chatbot that retrieves the top 3 relevant documents from Pinecone and answers with Groq's LLaMA-3.1-8B, strictly from the provided context. Says "I don't know" when the answer isn't in the docs.
+
+`Python` `Pinecone` `Groq` `LLaMA 3.1` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [AI Trip Planner](https://github.com/itsabdullah15/AI_Trip_Planner)
 AI travel assistant that plans trips end to end, using weather, place search, calculator and currency tools in an agent workflow.
@@ -58,7 +68,7 @@ AI travel assistant that plans trips end to end, using weather, place search, ca
 `Python` `LLM agents` `Tool calling`
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### [DevFest New Delhi Social Card](https://github.com/itsabdullah15/devfest-new-delhi-social-card)
 Browser tool where attendees and volunteers add a photo, pick a frame and format, and download a personalised card for LinkedIn, Instagram or X.
