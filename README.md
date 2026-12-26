@@ -38,6 +38,37 @@ AI Engineer with 4+ years building agentic workflows, RAG pipelines and LLM apps
 
 <img src="assets/divider.svg" alt="" width="100%">
 
+## 📌 Pinned Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### [Enterprise RAG QA](https://github.com/itsabdullah15/enterprise-rag-qa)
+RAG question-answering platform with FAISS retrieval, evaluation gates in CI and a containerised FastAPI deployment. Recall@5 0.92, MRR 0.88.
+
+`Python` `FastAPI` `LangChain` `FAISS` `Docker`
+
+</td>
+<td width="33%" valign="top">
+
+### [AI Trip Planner](https://github.com/itsabdullah15/AI_Trip_Planner)
+AI travel assistant that plans trips end to end, using weather, place search, calculator and currency tools in an agent workflow.
+
+`Python` `LLM agents` `Tool calling`
+
+</td>
+<td width="33%" valign="top">
+
+### [DevFest New Delhi Social Card](https://github.com/itsabdullah15/devfest-new-delhi-social-card)
+Browser tool where attendees and volunteers add a photo, pick a frame and format, and download a personalised card for LinkedIn, Instagram or X.
+
+`JavaScript` `Canvas` `React`
+
+</td>
+</tr>
+</table>
+
 ## 🧪 Featured Work
 
 - **WhatsApp Lead Agent for Real Estate Brokers** – answers property enquiries in seconds in English, Hindi or Arabic, shares matching listings and books site visits. Double-booking is blocked at the database level.
