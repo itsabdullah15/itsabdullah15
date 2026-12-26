@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Abdullah Shahid, AI Engineer and Developer Relations">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e1b4b"/></linearGradient>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+<clipPath id="c"><rect width="900" height="200" rx="14"/></clipPath></defs>
+<style>.n{font:700 46px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:url(#t)}.r{font:500 22px ui-monospace,SFMono-Regular,Menlo,monospace;fill:#cbd5e1}.s{font:400 14px ui-monospace,Menlo,monospace;fill:#64748b}</style>
+<g clip-path="url(#c)"><rect width="900" height="200" fill="url(#g)"/>
+<circle r="90" cx="140" cy="60" fill="#3b82f6" opacity=".18"><animate attributeName="cx" values="140;260;140" dur="9s" repeatCount="indefinite"/><animate attributeName="cy" values="60;120;60" dur="11s" repeatCount="indefinite"/></circle>
+<circle r="110" cx="760" cy="150" fill="#8b5cf6" opacity=".18"><animate attributeName="cx" values="760;640;760" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="150;70;150" dur="12s" repeatCount="indefinite"/></circle>
+<circle r="60" cx="450" cy="190" fill="#22d3ee" opacity=".12"><animate attributeName="cy" values="190;150;190" dur="8s" repeatCount="indefinite"/></circle>
+<text x="450" y="85" text-anchor="middle" class="n">Abdullah Shahid
+<animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/><animate attributeName="y" from="105" to="85" dur="1.2s" fill="freeze"/></text>
+<text x="450" y="152" text-anchor="middle" class="r" opacity="0">AI Engineer
+<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.2250;0.2500;1" values="1;1;0;0"/>
+<animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0;0.2250;0.2500;1" values="152;152;152;162;162"/></text><text x="450" y="152" text-anchor="middle" class="r" opacity="0">Developer Relations
+<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.2750;0.4750;0.5000;1.0000" values="0;0;1;1;0;0"/>
+<animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.2750;0.4750;0.5000;1.0000" values="162;162;152;152;162;162"/></text><text x="450" y="152" text-anchor="middle" class="r" opacity="0">Agents · RAG · Voice AI
+<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5250;0.7250;0.7500;1.0000" values="0;0;1;1;0;0"/>
+<animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.5250;0.7250;0.7500;1.0000" values="162;162;152;152;162;162"/></text><text x="450" y="152" text-anchor="middle" class="r" opacity="0">GDG Cloud New Delhi
+<animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.7750;0.9750;1.0000;1.0000" values="0;0;1;1;0;0"/>
+<animate attributeName="y" dur="12s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.7750;0.9750;1.0000;1.0000" values="162;162;152;152;162;162"/></text>
+<text x="450" y="182" text-anchor="middle" class="s">New Delhi, India</text></g></svg>
