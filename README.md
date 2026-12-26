@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Abdullah Shahid, AI Engineer and Developer Relations" width="100%">
+  <img src="assets/header.svg" alt="Abdullah Shahid, AI Engineer and DevRel Engineer" width="100%">
 </div>
 
 # Hi, I'm Abdullah Shahid 👋
 
-**AI Engineer & Developer Relations** · New Delhi, India
+**AI Engineer + DevRel Engineer** · New Delhi, India
 
 I ship AI agents that work in production, and grow the developer communities that adopt them.
 
