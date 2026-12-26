@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="40" viewBox="0 0 103 40" role="img" aria-label="X">
+<style>.t{font:500 14px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1c1917;letter-spacing:.2px}</style>
+<rect x=".5" y=".5" width="102" height="39" rx="9" fill="#faf8f4" stroke="#e4dfd3"/>
+<g transform="translate(18 10) scale(.8333)"><path fill="#1c1917" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></g>
+<text x="49" y="25" class="t">X</text>
+<path d="M76 26.5l7-7m0 0h-5m5 0v5" fill="none" stroke="#b59a5b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

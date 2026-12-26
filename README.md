@@ -3,11 +3,11 @@
 
   <p><b>I ship AI agents that work in production, and grow the developer communities that adopt them.</b></p>
 
-  <a href="https://abdullahshahid-dev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/abdullah1shahid/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/abdullah1shahid"><img src="https://img.shields.io/badge/X-0f172a?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://www.instagram.com/abdullxh.speaks/"><img src="https://img.shields.io/badge/Instagram-0f172a?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.gdgcloudnd.in/"><img src="https://img.shields.io/badge/GDG_Cloud_New_Delhi-0f172a?style=flat-square&logo=googlecloud&logoColor=white" alt="GDG Cloud New Delhi"></a>
+  <a href="https://abdullahshahid-dev.vercel.app/"><img src="assets/links/portfolio.svg" alt="Portfolio" height="40"></a>
+  <a href="https://www.linkedin.com/in/abdullah1shahid/"><img src="assets/links/linkedin.svg" alt="LinkedIn" height="40"></a>
+  <a href="https://x.com/abdullah1shahid"><img src="assets/links/x.svg" alt="X" height="40"></a>
+  <a href="https://www.instagram.com/abdullxh.speaks/"><img src="assets/links/instagram.svg" alt="Instagram" height="40"></a>
+  <a href="https://www.gdgcloudnd.in/"><img src="assets/links/gdg.svg" alt="GDG Cloud New Delhi" height="40"></a>
 
   <sub>New Delhi, India · Open to new roles and collaborations</sub>
 </div>

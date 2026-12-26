@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Abdullah Shahid, AI Engineer and DevRel Engineer, New Delhi">
 <style>
-.n{font:400 72px Georgia,'Times New Roman',serif;fill:#f5f5f4;letter-spacing:-1px}
-.l{font:500 13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#78716c;letter-spacing:3px}
-.t{font:500 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#d6d3d1}
-.r{font:400 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#78716c}
+.n{font:400 72px Georgia,'Times New Roman',serif;fill:#1c1917;letter-spacing:-1px}
+.l{font:500 12px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8a8478;letter-spacing:3px}
+.t{font:500 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#3f3a34}
+.r{font:400 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8a8478}
 </style>
-<rect x=".5" y=".5" width="899" height="249" rx="12" fill="#0c0a09" stroke="#292524"/>
+<rect x=".5" y=".5" width="899" height="249" rx="12" fill="#faf8f4" stroke="#e4dfd3"/>
 <text x="56" y="62" class="l">NEW DELHI, INDIA</text>
+<text x="844" y="62" text-anchor="end" class="l">AI · DEVELOPER RELATIONS</text>
 <text x="52" y="143" class="n">Abdullah Shahid<animate attributeName="opacity" from="0" to="1" dur="1s" begin="0s" fill="freeze"/><animate attributeName="y" from="155" to="143" dur="1s" begin="0s" fill="freeze"/></text>
-<rect x="56" y="170" width="788" height="1" fill="#d6c7a1" opacity=".55"><animate attributeName="width" from="0" to="788" dur="1.4s" begin="0s" fill="freeze"/></rect>
+<rect x="56" y="170" width="788" height="1" fill="#b59a5b" opacity=".8"><animate attributeName="width" from="0" to="788" dur="1.4s" begin="0s" fill="freeze"/></rect>
 <text x="56" y="206" class="t" opacity="0">AI Engineer + DevRel Engineer<animate attributeName="opacity" from="0" to="1" dur=".8s" begin=".5s" fill="freeze"/></text>
 <text x="844" y="206" text-anchor="end" class="r" opacity="1">Agents · RAG · Voice AI<animate attributeName="opacity" dur="10.5s" repeatCount="indefinite" keyTimes="0.0000;0.3000;0.3333;1.0000" values="1;1;0;0"/></text><text x="844" y="206" text-anchor="end" class="r" opacity="0">Developer communities<animate attributeName="opacity" dur="10.5s" repeatCount="indefinite" keyTimes="0.0000;0.3333;0.3667;0.6333;0.6667;1.0000" values="0;0;1;1;0;0"/></text><text x="844" y="206" text-anchor="end" class="r" opacity="0">GDG Cloud New Delhi<animate attributeName="opacity" dur="10.5s" repeatCount="indefinite" keyTimes="0.0000;0.6667;0.7000;0.9667;1.0000" values="0;0;1;1;0"/></text>
 </svg>
