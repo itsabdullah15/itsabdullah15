@@ -112,8 +112,6 @@ More on the [portfolio](https://abdullahshahid-dev.vercel.app/).
 
 ## 🛠️ Tech Stack
 
-<img src="assets/stack.svg" alt="Scrolling tech stack: Python, Go, FastAPI, LangGraph, MCP, RAG, Voice AI and more" width="100%">
-
 **Languages:** Python • Go • JavaScript • TypeScript
 
 **LLMs & Agents:** OpenAI • Claude • Gemini • Llama 3 • Mistral • LangGraph • LangChain • MCP • Multi-agent systems • ReAct
